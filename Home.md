@@ -1,6 +1,6 @@
 Welcome to the TeamCorrect wiki!
 
-GitHub HFOSS Top Choices
+GitHub HFOSS Project Top Choices
 1) Glucosio
 An open-source software that was created for the tracking and management of blood sugar and insulin levels. The app uses many different customisable graphs that allow you to track trends over weeks and months. The app is intended to help diabetics better track and maintain their levels.
 We decided to choose this as a possible candidate because Alex’s grandfather struggled with diabetes most of his life so we thought it would be an interesting choice.
