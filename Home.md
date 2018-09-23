@@ -1,4 +1,5 @@
 Welcome to the TeamCorrect wiki!
+
 Contributors: Daniel Baczmaga, Daniel Lee, Hannah Posch, Alex Thropp
 
 GitHub HFOSS Project Top Choices
