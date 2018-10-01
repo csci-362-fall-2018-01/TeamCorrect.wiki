@@ -2,6 +2,16 @@ Welcome to the TeamCorrect wiki!
 
 Contributors: Daniel Baczmaga, Daniel Lee, Hannah Posch, Alex Thropp
 
+**Date: 9/30/18**
+Deliverable #1
+
+Experience:
+Overall, the project is fairly straightforward and easy to follow. The tests were thorough and easy to run, and I appreciated the pass/fail description for each subunit test. The project included a variety of test builds, however, if the option “All Tests” was chosen, the return stated that the test suite was empty. The ability to run all of the tests will need to be fixed for future runs, as that will allow testing to be more efficient, but I did not mind running the tests on their own as they are organized and easy to find in the directory. I will be looking into a virtual device alternative as my current computer CPU is not supported, and my personal device is Apple. 
+
+Project: 
+The project is fairly robust and well organized. The developer made the code and terminology easy to follow with great documentation. I am personally excited to continue to  work on this project and contribute to make the overall application better. I am hoping to use a virtual device in the future to see the application running, but I am still able to compile, and run the code as necessary to complete the testing of this project.
+
+
 **Date: 9/19/18**
 myList.sh
 
