@@ -2,6 +2,15 @@ Welcome to the TeamCorrect wiki!
 
 Contributors: Daniel Baczmaga, Daniel Lee, Hannah Posch, Alex Thropp
 
+**Date: 10/15/18**
+Deliverable #2
+We had a good experience when creating deliverable #2 due to Glucosio's organization and ability to work with the app via the Android emulator and iOS app. We were able to create the test cases relatively easily, due to organization the project's requirements and focusing our tests on these main categories. Our first 5 test cases include: 
+1) Sharing Anonymous Data for Research
+2) User Data displayed graphically
+3) To verify that user data can be input properly
+4) To verify that the app successfully logs users past entries
+5) To verify that the app exports spreadsheet data effectively 
+
 **Date: 9/30/18**
 Deliverable #1
 
