@@ -2,6 +2,11 @@ Welcome to the TeamCorrect wiki!
 
 Contributors: Daniel Baczmaga, Daniel Lee, Hannah Posch, Alex Thropp
 
+**Date: 11/10/18**
+Deliverable #3
+
+Deliverable 3’s production was probably the most tricky as we were required to navigate between a shell script and java files, and ensure the syntax between them worked seamlessly. We were required to create a shell script in bash that would automate our java test files for our project, Glucosio. This required that our shell could navigate the correct directories and automatically run through our test cases. We also needed to ensure that our java test files could compile and execute from terminal as that is how the framework would run each file. These requirements required time and collaboration to complete and overall we are happy with the progress we made. The syntax of the script may have required a bit of trial and error, but once it was working, it made the testing of our project Glucosio much more efficient.
+
 **Date: 10/15/18**
 Deliverable #2
 
