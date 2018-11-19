@@ -2,6 +2,11 @@ Welcome to the TeamCorrect wiki!
 
 Contributors: Daniel Baczmaga, Daniel Lee, Hannah Posch, Alex Thropp
 
+**Date: 11/18/18**
+Deliverable #4
+
+Deliverable 4’s production was difficult as we needed to revise our script to be more universal and modifiable. We wanted our script to run all of the tests without requiring hard coding the commands to compile our test java files. However, most of the java files in Glucosio must be compiled simultaneously and executed in a specific order which required us to build a creative solution to our script problem. After solving this, we had a good experience with building the test cases and using our script to run them. We split up the test case creation among us to ensure that we were all contributing to the testing and also testing different portions of Glucosio’s requirements. Overall, we believe that our Glucosio testing framework provides a buildable solution to testing the functionality and features of the Glucosio application and can be enhanced with further tests in the future.
+
 **Date: 11/10/18**
 Deliverable #3
 
