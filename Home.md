@@ -1,6 +1,10 @@
 Welcome to the TeamCorrect wiki!
 
-Contributors: Daniel Baczmaga, Daniel Lee, Hannah Posch, Alex Thropp
+Contributors: Hannah Posch, Alex Thropp, Daniel Lee, Daniel Baczmaga
+
+**Date: 11/27/18**
+Deliverable #5
+Fault injection was a fun experience because it meant breaking the code that we have been thoroughly testing. For our application, modifying the logic and expressions for the Glucose application made the most sense to ensure that the application was not comparing or calculating numbers correctly. We are happy with our fault injection as they test a variety of the functionality of the system. All 5 fault injections broke their respective functions and did not break additional functionality of the code. This illustrates how well the Glucosio application is low coupled and ensures the maximum functionality of the system overall. 
 
 **Date: 11/18/18**
 Deliverable #4
