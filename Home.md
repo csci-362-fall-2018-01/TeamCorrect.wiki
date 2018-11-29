@@ -2,6 +2,18 @@ Welcome to the TeamCorrect wiki!
 
 Contributors: Hannah Posch, Alex Thropp, Daniel Lee, Daniel Baczmaga
 
+**Date: 11/28/19**
+Deliverable #6
+Experiences and Lessons Learned
+For this final deliverable, our team needed to compile the previous documents into a coherent document and finalize our presentation. We had a chance to review everything and revise any previous documents if necessary.
+This project was challenging due to the complexity of the Glucosio project and the testing framework required. It was even more challenging due to the team aspect which required consistent communication and teamwork. We have learned many lessons from the project including new skills in Bash, Java, and testing. We have also learned about effective team dynamics and how to maintain a cohesive team when the challenges from other school projects come up.
+
+Team Evaluation
+Overall, our team worked well, and we were able to keep up with communication for each deliverable. We did struggle with participation at some points, but some team members filled in the gaps and made up any work that was not completed. We did not want any deliverables to not be submitted on time, so this required extra effort at some points from some team members. After completing the project, we are happy with the automated testing framework that we wrote and the ability for it to be applied to even more test cases than 25. Glucosio is a huge project and we could have continued building test cases for another semester, but we feel we captured some of the most important ones in terms of the application’s functionality.
+
+Evaluation of Project Assignments
+These project assignments were challenging and rewarding. It was difficult at first jumping into bash and immediately starting on a framework even with tutorials. However, after working on this project, as a team, we are much more comfortable with terminal and using bash to create an automated script. We believe the assignments were spaced out appropriately and allowed enough time for completion. Overall, the project was a great challenge and we feel that we learned a lot throughout the whole process.
+
 **Date: 11/27/18**
 Deliverable #5
 Fault injection was a fun experience because it meant breaking the code that we have been thoroughly testing. For our application, modifying the logic and expressions for the Glucose application made the most sense to ensure that the application was not comparing or calculating numbers correctly. We are happy with our fault injection as they test a variety of the functionality of the system. All 5 fault injections broke their respective functions and did not break additional functionality of the code. This illustrates how well the Glucosio application is low coupled and ensures the maximum functionality of the system overall. 
